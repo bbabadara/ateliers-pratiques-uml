@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  # Serveur web simple pour héberger draw.io (éditeur de diagrammes UML)
+  drawio:
+    image: jgraph/drawio:latest
+    ports:
+      - "3000:8080"
+    volumes:
+      - ./:/workspace/
+
+volumes:

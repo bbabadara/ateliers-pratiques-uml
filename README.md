@@ -58,3 +58,31 @@ Le dossier `projet-final/` contient la modélisation UML complète de l'applicat
 | Exporter en PDF | Fichier > Exporter > PDF |
 
 ---
+
+## 🔗 Parcours et liens vers les autres cours
+
+Ce cours fait partie d'un ensemble de 6 supports pédagogiques disponibles dans le dossier parent `cours-php/`.
+
+| Cours | Dossier | Thème principal | Niveau |
+|-------|---------|-----------------|--------|
+| **PHP POO → Laravel** | `cours-php/` | POO, architecture type Laravel, API REST, projet bibliothèque | Débutant → Avancé |
+| **PHP Fondamentaux** | `cours-php-fondamentaux/` | Syntaxe, console CLI, procédural, sessions, PDO, fichiers, sécurité, SPA, MVC maison | Débutant → Intermédiaire |
+| **Java** | `cours-java/` | POO, architecture en couches, Spring Boot, MVC, JPA, API REST, Security | Intermédiaire → Avancé |
+| **Python** | `cours-python/` | POO, architecture en couches console, Flask, SQLAlchemy, API REST, Django | Intermédiaire → Avancé |
+| **MERISE** | `cours-merise/` | MCD, MLD, MPD, MCT, MLT, MOT | Conception |
+
+### 🗺️ Parcours suggéré depuis ce cours
+
+1. **Java** — pour implémenter les classes et séquences UML en code concret
+2. **Python** — pour implémenter les diagrammes UML avec Flask ou Django
+3. **MERISE** — pour compléter la conception avec le modèle de données
+
+### 🏗️ Projet interconnecté
+
+Un **projet transversal Médiathèque complète** assemble tous les cours :
+- API REST Java (Spring Boot)
+- Interface web PHP procédural (consomme l'API Java)
+- Scripts Python d'automatisation
+- Conception UML et MERISE
+
+Voir : `../projet-intercours/README.md`
